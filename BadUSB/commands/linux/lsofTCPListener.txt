@@ -1,0 +1,2 @@
+REM List all TCP listening processes
+STRING sudo lsof -iTCP -sTCP:LISTEN -nP

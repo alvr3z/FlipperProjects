@@ -1,0 +1,2 @@
+STRING attack.mitre.org 
+ENTER

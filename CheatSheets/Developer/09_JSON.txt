@@ -1,0 +1,41 @@
+JSON QUICK REFERENCE
+
+OBJECT
+
+{
+  "name": "John",
+  "age": 30
+}
+
+ARRAY
+
+[
+  "red",
+  "green",
+  "blue"
+]
+
+DATA TYPES
+
+String
+Number
+Boolean
+Object
+Array
+null
+
+EXAMPLE
+
+{
+  "user": {
+    "id": 10,
+    "admin": false,
+    "roles": [
+      "user",
+      "developer"
+    ]
+  }
+}
+
+JSON requires double quotes for keys and strings.
+No trailing comma.

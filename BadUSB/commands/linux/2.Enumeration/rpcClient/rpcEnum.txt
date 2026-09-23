@@ -1,0 +1,1 @@
+STRING rpcclient -U "" -N 192.168.1.20

@@ -1,0 +1,1 @@
+STRING Remove-Item "$env:SystemRoot\System32\spool\PRINTERS\*" -Force

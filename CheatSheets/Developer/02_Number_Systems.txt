@@ -1,0 +1,29 @@
+NUMBER SYSTEMS
+
+BINARY
+Base 2
+Digits: 0-1
+Prefix: 0b
+
+DECIMAL
+Base 10
+Digits: 0-9
+
+HEXADECIMAL
+Base 16
+Digits: 0-9 A-F
+Prefix: 0x
+
+COMMON VALUES
+
+Binary     Decimal     Hex
+0000       0           0
+0001       1           1
+0010       2           2
+0100       4           4
+1000       8           8
+1111       15          F
+11111111   255         FF
+
+1 hex digit = 4 bits
+2 hex digits = 1 byte

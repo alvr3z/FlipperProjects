@@ -1,0 +1,1 @@
+STRING xfreerdp /v:192.168.1.30 /u:administrator

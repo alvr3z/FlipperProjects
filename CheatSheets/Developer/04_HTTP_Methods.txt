@@ -1,0 +1,29 @@
+HTTP METHODS
+
+GET
+Retrieve resource
+
+POST
+Create/send data
+
+PUT
+Replace resource
+
+PATCH
+Partially modify resource
+
+DELETE
+Delete resource
+
+HEAD
+GET headers only
+
+OPTIONS
+Return supported communication options
+
+COMMON CRUD MAPPING
+
+CREATE = POST
+READ   = GET
+UPDATE = PUT / PATCH
+DELETE = DELETE

@@ -1,0 +1,1 @@
+STRING grep -v "DEBUG" application.log

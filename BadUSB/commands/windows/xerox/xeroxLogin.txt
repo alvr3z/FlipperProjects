@@ -1,0 +1,8 @@
+REM Opens browser and goes directly to login page
+
+GUI x
+DELAY 200
+STRING http://10.10.10.10/properties/authentication/login.php
+ENTER
+
+

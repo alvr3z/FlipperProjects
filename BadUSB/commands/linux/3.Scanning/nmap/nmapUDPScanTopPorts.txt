@@ -1,0 +1,1 @@
+STRING sudo nmap -sU --top-ports 100 192.168.56.10 -Pn -n -oA udp-top100

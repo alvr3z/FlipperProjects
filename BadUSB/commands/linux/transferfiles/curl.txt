@@ -1,0 +1,2 @@
+REM Send a basic HTTP GET request
+STRING curl https://example.com

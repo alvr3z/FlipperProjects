@@ -1,0 +1,1 @@
+STRING curl -v https://example.com

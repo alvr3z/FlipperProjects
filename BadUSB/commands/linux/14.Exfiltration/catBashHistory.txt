@@ -1,0 +1,1 @@
+STRING cat ~/.bash_history

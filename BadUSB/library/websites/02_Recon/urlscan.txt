@@ -1,0 +1,3 @@
+REM 02_Recon/urlscan.txt
+STRING https://urlscan.io/
+ENTER

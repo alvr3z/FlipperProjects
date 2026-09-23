@@ -1,0 +1,17 @@
+REM Training indicators: unexpected shipment, generic sender, fear of losing a package, request to follow an external link.
+STRING Subject: Delivery Attempt Failed
+ENTER
+STRING Hello,
+ENTER
+STRING We attempted to deliver your package today but were unable to complete the delivery.
+ENTER
+STRING Tracking Number: PKG-92847102
+ENTER
+STRING Please confirm your delivery information to schedule another attempt:
+ENTER
+STRING {malicious link here}
+ENTER
+STRING Your package may be returned to the sender if no action is taken.
+ENTER
+STRING Delivery Support
+ENTER

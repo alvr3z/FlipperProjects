@@ -1,0 +1,9 @@
+GUI r
+STRING cmd.exe
+ENTER 
+DELAY 200
+STRING net stop spooler
+ENTER 
+DELAY 200
+STRING del /Q /F %systemroot%\SYSTEM32\spool\PRINTERS\*.*
+ENTER

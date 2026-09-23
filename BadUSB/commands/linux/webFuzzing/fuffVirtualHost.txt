@@ -1,0 +1,1 @@
+STRING ffuf -u http://target -H "Host: FUZZ.example.com" -w subdomains.txt

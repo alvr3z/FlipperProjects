@@ -1,0 +1,5 @@
+REM Directories Microsoft Active Directory, OpenLDAP, Apache Directory Server, 389 Directory Server
+REM -x simple bind for anonymous enumeration
+REM -H LDAP server URI
+REM -s Search Scope (base (base project), one(one level below the base), sub(entire subtree recursively))
+STRING ldapsearch -x -H ldap://192.168.56.10 -s base namingContexts

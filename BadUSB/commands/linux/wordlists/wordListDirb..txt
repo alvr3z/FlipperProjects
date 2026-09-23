@@ -1,0 +1,1 @@
+STRING /usr/share/wordlists/dirb/common.txt

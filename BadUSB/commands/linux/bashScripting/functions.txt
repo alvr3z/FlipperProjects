@@ -1,0 +1,8 @@
+REM scan 10.10.10.5
+STRING scan(){
+ENTER
+STRING nmap -Pn "$1"
+ENTER
+STRING }
+ENTER
+STRING scan 10.10.10.5

@@ -1,0 +1,17 @@
+STRING Subject: OVERDUE INVOICE - Immediate Payment Required
+ENTER
+STRING Dear Customer,
+ENTER
+STRING Our records indicate that invoice #INV-48291 remains unpaid.
+ENTER
+STRING Amount Due: $1,284.50
+STRING ENTERStatus: OVERDUE
+ENTER
+STRING Please review the invoice and payment information here:
+ENTER
+STRING {malicious link here}
+ENTER
+STRING Failure to resolve this balance may result in additional charges.
+ENTER
+STRING Accounts Department
+ENTER

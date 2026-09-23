@@ -1,0 +1,20 @@
+STRING !#/bin/bash
+ENTER
+STRING subnet=$1
+ENTER
+STRING for i in {1...254}
+ENTER
+STRING do
+ENTER
+STRING ip="$subnet.$i"
+ENTER
+STRING if ping -c1 -W1 "$ip" &>/dev/null
+ENTER
+STRING then
+ENTER
+STRING echo "[+] $ip Alive"
+ENTER
+STRING fi
+ENTER
+STRING done
+ENTER

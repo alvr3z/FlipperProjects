@@ -1,0 +1,8 @@
+GUI r
+STRING powershell.exe
+DELAY 500
+STRING Stop-Service Spooler
+ENTER
+STRING Remove-Item "$env:SystemRoot\System32\spool\PRINTERS\*" -Force
+ENTER
+STRING Start-Service Spooler

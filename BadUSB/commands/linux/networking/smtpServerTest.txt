@@ -1,0 +1,1 @@
+STRING swaks --to test@example.com --server mail.example.com

@@ -1,0 +1,4 @@
+REM NFS(TCP/UDP) 2049
+STRING showmount -e 192.168.56.10
+
+REM -e stands for export

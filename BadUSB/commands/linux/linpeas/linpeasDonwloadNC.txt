@@ -1,0 +1,1 @@
+STRING sudo nc -q 5 -lvnp 80 < linpeas.sh

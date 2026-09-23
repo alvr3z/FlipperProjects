@@ -1,0 +1,1 @@
+STRING sudo nmap -sC -sV -p22,80,445 192.168.56.10 -Pn -n -oA services

@@ -1,0 +1,43 @@
+SQL QUICK REFERENCE
+
+SELECT
+SELECT * FROM users;
+
+FILTER
+SELECT * FROM users
+WHERE id = 10;
+
+INSERT
+INSERT INTO users(name)
+VALUES ('John');
+
+UPDATE
+UPDATE users
+SET name = 'John'
+WHERE id = 10;
+
+DELETE
+DELETE FROM users
+WHERE id = 10;
+
+SORT
+ORDER BY name ASC;
+ORDER BY name DESC;
+
+LIMIT
+LIMIT 10;
+
+COUNT
+SELECT COUNT(*) FROM users;
+
+JOIN
+SELECT *
+FROM users
+JOIN orders
+ON users.id = orders.user_id;
+
+GROUP
+GROUP BY column;
+
+NULL
+WHERE column IS NULL;

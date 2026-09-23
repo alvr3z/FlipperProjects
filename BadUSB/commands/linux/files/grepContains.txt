@@ -1,0 +1,1 @@
+STRING grep "error" application.log

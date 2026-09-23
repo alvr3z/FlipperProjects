@@ -1,0 +1,1 @@
+STRING dig example.com A +short

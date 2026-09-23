@@ -1,0 +1,22 @@
+MEMORY UNITS
+
+Byte (B) = 8 bits
+Kilobyte (kB) = 1,024 bytes
+Megabyte (MB) = 1,024 kB
+Gigabyte (GB) = 1,024 MB
+Terabyte (TB) = 1,024 GB
+Petabyte (PB) = 1,024 TB
+Exabyte (EB) = 1,024 PB
+Zettabyte (ZB) = 1,024 EB
+Yottabyte (YB) = 1,024 ZB
+
+DECIMAL POWERS
+
+kB = 10^3 bytes
+MB = 10^6 bytes
+GB = 10^9 bytes
+TB = 10^12 bytes
+PB = 10^15 bytes
+EB = 10^18 bytes
+ZB = 10^21 bytes
+YB = 10^24 bytes

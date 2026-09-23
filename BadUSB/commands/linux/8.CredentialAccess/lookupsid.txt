@@ -1,0 +1,1 @@
+STRING python3 ~/impacket/examples/lookupsid.py practicelabs.com/aimar:Passw0rd@192.169.0.1

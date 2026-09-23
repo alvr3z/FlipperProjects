@@ -1,0 +1,3 @@
+REM 03_OSINT/Wayback_Machine.txt
+STRING https://web.archive.org/
+ENTER

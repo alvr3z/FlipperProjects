@@ -1,0 +1,15 @@
+REM Training indicators: impersonation of IT, service interruption threat, credential verification request, urgency.
+STRING Subject: Important Mailbox Upgrade Required
+ENTER
+STRING Dear User,
+ENTER
+STRING We are currently upgrading our email servers. Your mailbox has not yet been migrated to the new system.
+ENTER
+STRING To prevent interruption of your email service, confirm your account:
+ENTER
+STRING {malicious link here}
+ENTER
+STRING Accounts that are not confirmed today may temporarily lose access.
+ENTER
+STRING IT Administration
+ENTER

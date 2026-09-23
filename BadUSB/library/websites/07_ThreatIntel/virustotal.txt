@@ -1,0 +1,3 @@
+REM 04_ThreatIntel/VirusTotal.txt
+STRING https://www.virustotal.com/
+ENTER

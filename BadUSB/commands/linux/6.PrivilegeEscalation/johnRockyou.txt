@@ -1,0 +1,1 @@
+STRING john --wordlist=/usr/share/wordlists/rockyou.txt kerb_hash

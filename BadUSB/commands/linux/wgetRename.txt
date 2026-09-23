@@ -1,0 +1,1 @@
+STRING wget -O result.txt https://example.com/file.txt

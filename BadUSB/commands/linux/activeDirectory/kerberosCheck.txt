@@ -1,0 +1,4 @@
+REM The krb5-enum-users NSE script identifies valid usernames against Kerberos (running on TCP/88). The script takes a realm (identifying the Kerberos realm) and a userdb (the users.txt file).
+REM The results of this NSE script indicate that gordonb and pablo usernames both exist in the practicelabs.com domain.
+
+STRING nmap -Pn -p 88 --script=krb5-enum-users --script-args krb5-enum-users.realm='practicelabs.com',userdb=users.txt 192.168.0.1

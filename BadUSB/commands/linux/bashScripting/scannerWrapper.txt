@@ -1,0 +1,11 @@
+STRING # parameter $0 script name and $1 ip passed
+STRING # use: ./script.sh 10.10.0.1
+ENTER
+STRING !#/bin/bash
+ENTER
+STRING echo "++ Recon Starded ++"
+ENTER
+STRING echo "Target: $1"
+ENTER
+
+

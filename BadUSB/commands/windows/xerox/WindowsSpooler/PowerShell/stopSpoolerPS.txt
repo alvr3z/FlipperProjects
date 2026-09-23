@@ -1,0 +1,6 @@
+GUI r
+STRING powershell.exe
+ENTER 
+DELAY 500
+STRING Stop-Service Spooler
+ENTER

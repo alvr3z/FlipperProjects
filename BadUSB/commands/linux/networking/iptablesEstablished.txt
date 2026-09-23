@@ -1,0 +1,1 @@
+STRING sudo iptables -A INPUT -m conntrack --ctstate ESTABLISHED,RELATED -j ACCEPT

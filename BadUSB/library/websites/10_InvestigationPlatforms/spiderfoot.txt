@@ -1,0 +1,2 @@
+STRING https://www.spiderfoot.net/
+ENTER

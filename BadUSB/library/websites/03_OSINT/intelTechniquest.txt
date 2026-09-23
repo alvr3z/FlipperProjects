@@ -1,0 +1,3 @@
+REM 03_OSINT/IntelTechniques.txt
+STRING https://inteltechniques.com/tools/
+ENTER

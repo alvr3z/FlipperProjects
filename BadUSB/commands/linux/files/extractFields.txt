@@ -1,0 +1,2 @@
+REM cut -d: -f1 /etc/passwd
+STRING cut -d DELIMITER -f FIELD_POS /etc/passwd

@@ -1,0 +1,2 @@
+REM search hosts
+STRING sudo nmap -sn 192.168.56.0/24 -n

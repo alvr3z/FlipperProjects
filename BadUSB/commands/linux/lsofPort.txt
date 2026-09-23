@@ -1,0 +1,2 @@
+REM Show which process is using port 8080
+STRING sudo lsof -i :8080

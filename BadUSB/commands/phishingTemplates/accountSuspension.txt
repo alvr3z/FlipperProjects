@@ -1,0 +1,16 @@
+REM Training indicators: fear, very short deadline, unexpected security warning, login/identity request.
+
+STRING Subject: Security Alert - Account Scheduled for Suspension
+ENTER
+STRING Dear User,
+ENTER
+STRING We detected unusual activity associated with your account.
+ENTER
+STRING For your protection, your account has been scheduled for suspension. If you recognize the recent activity, confirm your identity below:
+ENTER
+STRING {malicious link here}
+ENTER
+STRING You must complete verification within 2 hours to prevent account suspension.
+ENTER
+STRING Security Team
+ENTER

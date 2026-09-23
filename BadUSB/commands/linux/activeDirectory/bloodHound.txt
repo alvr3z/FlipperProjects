@@ -1,0 +1,5 @@
+REM Note: Bloodhound is a program that analyzes Active Directory rights and relationships to discover misconfigurations and vulnerabilities. Before running Bloodhound, data must be gathered, from Kali, using the bloodhound-python script.
+REM The -u and -p switches identify the domain level username and password which have been discovered. The "-ns" switch identifies the domain nameserver, the "-d" switch identifies the domain to query, and the "-c" switch the Collection Method (all information will be collected).
+REM The result of this command will be a set of JSON files created from Active Directory data, which can be analyzed with Bloodhound.
+
+STRING bloodhound-python -u pablo -p letmein -ns 192.168.0.1 -d practicelabs.com -c All

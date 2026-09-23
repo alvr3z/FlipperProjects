@@ -1,0 +1,11 @@
+STRING !#/bin/bash
+ENTER
+string ports={21 22 80 443 445}
+STRING for port in "${ports[@]}"
+ENTER
+STRING do
+ENTER
+STRING echo "$port"
+ENTER
+STRING done
+ENTER

@@ -1,0 +1,3 @@
+REM 05_People/Sherlock.txt
+STRING https://github.com/sherlock-project/sherlock
+ENTER

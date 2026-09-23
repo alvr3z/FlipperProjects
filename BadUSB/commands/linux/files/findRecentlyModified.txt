@@ -1,0 +1,1 @@
+STRING find / -mtime -1 2>/dev/null

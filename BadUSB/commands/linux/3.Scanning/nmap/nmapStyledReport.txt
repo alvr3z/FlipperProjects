@@ -1,0 +1,1 @@
+STRING sudo nmap -sS -A -sC -oX LAB --stylessheet https:://raw.githubusercontent.com/honze-net/nmap-bootstrap-xsl/master/nmap-bootstrap.xsl 192.168.0.2 192.168.0.3

@@ -1,0 +1,2 @@
+REM Remove Stopped Containers
+STRING docker container prune

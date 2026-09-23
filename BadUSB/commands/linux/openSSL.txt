@@ -1,0 +1,2 @@
+REM Inspect a TLS connection and certificate
+STRING openssl s_client -connect example.com:443 

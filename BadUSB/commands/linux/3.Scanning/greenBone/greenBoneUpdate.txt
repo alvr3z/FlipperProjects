@@ -1,0 +1,2 @@
+REM sudo /usr/bin/gvm-feed-update
+STRING sudo /usr/bin/greenbone-feed-sync

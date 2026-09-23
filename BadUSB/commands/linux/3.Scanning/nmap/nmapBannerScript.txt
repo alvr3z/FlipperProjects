@@ -1,0 +1,1 @@
+STRING sudo nmap --script banner 192.168.0.2 192.169.0.3

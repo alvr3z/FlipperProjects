@@ -1,0 +1,1 @@
+STRING sudo nmap -Pn -sV -script=vuln 192.168.0.6

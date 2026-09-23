@@ -1,0 +1,1 @@
+STRING sudo nmap -p- --min-rate 2000 -Pn -n 192.168.56.10 -oG allports.gnmap

@@ -1,0 +1,1 @@
+STRING sudo nmap -p80,443 --script http-title,http-headers 192.168.56.10

@@ -1,0 +1,2 @@
+REM Open a raw TCP connection
+STRING nc 127.0.0.1 8080

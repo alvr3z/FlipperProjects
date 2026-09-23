@@ -1,0 +1,6 @@
+STRING sc stop spooler
+ENTER
+STRING del /Q /F %systemroot%\SYSTEM32\spool\PRINTER\*.*
+ENTER
+STRING sc start spooler
+ETNER

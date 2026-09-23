@@ -1,0 +1,33 @@
+LINUX PERMISSIONS
+
+r = Read
+w = Write
+x = Execute
+
+VALUES
+
+r = 4
+w = 2
+x = 1
+
+COMMON
+
+777 = rwxrwxrwx
+755 = rwxr-xr-x
+700 = rwx------
+644 = rw-r--r--
+600 = rw-------
+
+ORDER
+
+Owner | Group | Others
+
+COMMANDS
+
+chmod 755 file
+chmod +x file
+chown user file
+chown user:group file
+
+ls -l
+View permissions

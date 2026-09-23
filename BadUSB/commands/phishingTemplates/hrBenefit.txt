@@ -1,0 +1,18 @@
+REM Training indicators: unexpected reward, financial incentive, urgency, generic greeting, request for employee information.
+
+STRING Subject: Employee Benefit Available - Action Required
+ENTER
+STRING Hello Employee,
+ENTER
+STRING You have been selected to receive an additional employee benefit as part of this month's benefits update.
+ENTER
+STRING Eligible Amount: $500
+ENTER
+STRING Confirm your employee information to receive your benefit:
+ENTER
+STRING {malicious link here}
+ENTER
+STRING Registration closes at the end of the day.
+ENTER
+STRING Human Resources
+ENTER

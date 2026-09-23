@@ -1,0 +1,3 @@
+REM 05_People/WhatsMyName.txt
+STRING https://whatsmyname.app/
+ENTER

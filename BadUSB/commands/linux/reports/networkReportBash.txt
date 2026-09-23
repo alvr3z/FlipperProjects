@@ -1,0 +1,1 @@
+STRING { echo "==== SYSTEM INFO ===="; uname -a; echo "==== USERS ===="; cat /etc/passwd; echo "==== NETWORK ===="; ip addr; echo "==== PROCESSES ===="; ps aux } > report.txt

@@ -1,0 +1,1 @@
+STRING sudo nmap -p445 --script smb-protocols,smb2-security-mode 192.168.56.10

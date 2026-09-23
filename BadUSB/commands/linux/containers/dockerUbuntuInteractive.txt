@@ -1,0 +1,1 @@
+STRING docker run -it --name ubuntu-lab ubuntu:24.04 bash

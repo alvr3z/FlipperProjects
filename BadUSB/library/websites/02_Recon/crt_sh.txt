@@ -1,0 +1,3 @@
+REM 02_Recon/crt_sh.txt
+STRING https://crt.sh/
+ENTER

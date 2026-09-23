@@ -1,0 +1,1 @@
+STRING /usr/share/seclists/Discovery/Web-Content/

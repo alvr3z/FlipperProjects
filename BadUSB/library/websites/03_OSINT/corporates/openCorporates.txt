@@ -1,0 +1,3 @@
+REM 03_OSINT/OpenCorporates.txt
+STRING https://opencorporates.com/
+ENTER

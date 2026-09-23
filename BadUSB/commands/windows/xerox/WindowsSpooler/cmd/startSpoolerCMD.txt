@@ -1,0 +1,2 @@
+STRING net start spooler
+ENTER

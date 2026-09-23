@@ -1,0 +1,2 @@
+REM Extracting bytes
+STRING xxd image.jpg

@@ -1,0 +1,3 @@
+REM 02_Recon/Shodan.txt
+STRING https://www.shodan.io/
+ENTER

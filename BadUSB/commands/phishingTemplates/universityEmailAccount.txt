@@ -1,0 +1,9 @@
+STRING Subject: Support
+ENTER
+STRING Your University E-mail account will be permanently locked tomorrow due to several negligence of emails regarding mailbox upgrade. To avoid this please click the link below and login to verify your FSU email account.
+ENTER
+STRING {malicious link here}
+ENTER
+STRING Regards,
+ENTER
+STRING ITS Help Desk

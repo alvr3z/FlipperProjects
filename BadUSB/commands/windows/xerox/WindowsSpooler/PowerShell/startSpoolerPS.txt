@@ -1,0 +1,6 @@
+GUI r
+STRING cmd.exe
+ENTER
+DELAY 500
+STRING Start-Service Spooler
+ENTER 

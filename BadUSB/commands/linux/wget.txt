@@ -1,0 +1,1 @@
+STRING wget https://example.com/file.txt

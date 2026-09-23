@@ -1,0 +1,14 @@
+DELAY 500
+GUI r
+DELAY 500
+STRING powershell
+ENTER 
+DELAY 500
+STRING $headers=@{"User-Agent"="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36";"Accept"="application/json"}
+ENTER
+DELAY 500
+STRING $location = Invoke-RestMethod -Uri "https://ipinfo.io/json" -Headers $headers
+ENTER
+DELAY 500
+STRING echo $location
+ENTER

@@ -1,0 +1,1 @@
+STRING ffuf -u http://target/FUZZ -w wordlist.txt -fs 4242

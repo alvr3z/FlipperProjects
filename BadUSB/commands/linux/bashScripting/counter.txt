@@ -1,0 +1,7 @@
+STRING !#/bin/bash
+ENTER
+STRING count=0
+ENTER
+STRING ((count++))
+ENTER
+STRING echo "$count"

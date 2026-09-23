@@ -1,0 +1,5 @@
+GUI
+STRING services
+DELAY 500
+ENTER
+

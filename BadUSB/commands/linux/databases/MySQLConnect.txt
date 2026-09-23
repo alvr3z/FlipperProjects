@@ -1,0 +1,1 @@
+STRING mysql -h 192.168.1.20 -u user -p

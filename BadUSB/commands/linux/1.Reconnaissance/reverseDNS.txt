@@ -1,0 +1,1 @@
+STRING dig -x 8.8.8.8 +short

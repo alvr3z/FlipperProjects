@@ -1,0 +1,18 @@
+REM Training indicators: curiosity, sensitive-sounding filename, unexpected document, login request, artificial deadline.
+
+STRING Subject: Confidential Document Shared With You
+ENTER
+STRING Hello,
+ENTER
+STRING A confidential document has been shared with your account and requires your review.
+ENTER
+STRING Document: Employee_Salary_Adjustments.pdf
+ENTER
+STRING Sign in to access the document:
+ENTER
+STRING {malicious link here}
+ENTER
+STRING The document will no longer be available after 24 hours.
+ENTER
+STRING Document Sharing Service
+ENTER

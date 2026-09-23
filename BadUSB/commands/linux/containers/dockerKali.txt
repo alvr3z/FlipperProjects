@@ -1,0 +1,8 @@
+STRING docker pull kalilinux/kali-rolling
+ENTER
+DELAY 100
+STRING docker images
+ENTER
+DELAY 100
+REM Start Interactive container
+STRING docker run -it --name kali-lab kalilinux/kali-rolling

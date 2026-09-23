@@ -1,0 +1,1 @@
+STRING docker exec kali-lab whoami

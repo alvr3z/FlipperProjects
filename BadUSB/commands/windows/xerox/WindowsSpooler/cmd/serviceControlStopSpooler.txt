@@ -1,0 +1,2 @@
+STRING sc stop spooler
+ENTER
