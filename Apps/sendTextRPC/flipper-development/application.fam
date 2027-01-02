@@ -1,0 +1,19 @@
+# For details & more options, see documentation/AppManifests.md in firmware repo
+
+App(
+    appid="rce_app",  # Must be unique
+    name="rce-ble",  # Displayed in menus
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="rce_app_main",
+    # Additional Stack for GUI and message processing
+    stack_size=4 * 1024,
+
+    fap_category="Examples",
+    # Optional values
+    fap_version="0.2",
+    fap_icon="rce_app.png",  # 10x10 1-bit PNG
+    fap_description="Android text send to flipper using Bluetooth",
+    fap_author="alvr3z",
+    # fap_weburl="https://github.com/user/rce_app",
+    fap_icon_assets="images",  # Image assets to compile for this application
+)
